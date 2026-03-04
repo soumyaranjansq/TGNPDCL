@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic[email]
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+apscheduler
+python-dotenv
+aiofiles
+# cx_Oracle  # Uncomment for Oracle 11g production
